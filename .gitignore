@@ -1,0 +1,27 @@
+# Secrets — NEVER commit
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Backups
+backups/
+
+# Logs
+logs/
+*.log
+
+# Agent knowledge (lives in ../Orchestrator, not in repo)
+AGENTS.md
+CLAUDE.md
+
+# Claude Code local settings
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

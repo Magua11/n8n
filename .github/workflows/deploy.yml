@@ -1,0 +1,15 @@
+name: Deploy n8n
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: Deploy to Production
+    runs-on: [self-hosted, Linux]
+
+    steps:
+      - name: Deploy n8n
+        run: ${{ vars.STACK_ROOT }}/n8n/scripts/deploy.sh
